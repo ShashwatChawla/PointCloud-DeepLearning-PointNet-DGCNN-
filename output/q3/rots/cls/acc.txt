@@ -1,0 +1,13 @@
+### Q3 Acc: 
+- axis :x, deg :90 | test accuracy: 0.28226652675760755
+- axis :x, deg :45 | test accuracy: 0.6222455403987408
+- axis :x, deg :180 | test accuracy: 0.657922350472193
+
+- axis :y, deg :45 | test accuracy: 0.7040923399790137
+- axis :y, deg :90 | test accuracy: 0.5750262329485835
+- axis :y, deg :180 | test accuracy: 0.3273871983210913
+
+
+- axis :z, deg :45 | test accuracy: 0.5697796432318992
+- axis :z, deg :90 | test accuracy: 0.25813221406086045
+- axis :z, deg :180 | test accuracy: 0.5624344176285414

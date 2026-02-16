@@ -1,0 +1,684 @@
+<h2 id="classification-model">Classification Model</h2>
+<h4 id="accuracy-curve">Accuracy Curve</h4>
+<p><img src="output/q1/cls-plot-acc.png" alt="img"></p>
+<h4 id="loss-curve">Loss Curve</h4>
+<p><img src="output/q1/cls-plot-loss.png" alt="img"></p>
+<blockquote>
+<p>Test-accuracy from <strong>python eval_cls.py: 0.97</strong></p>
+</blockquote>
+<h4 id="corrected-predicted-pointclouds">Corrected Predicted PointClouds</h4>
+<table>
+<thead>
+<tr>
+<th>pred-class</th>
+<th>gt-class</th>
+<th>point-cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q1/cls_correct_q1_0_0.gif" alt="img"></td>
+</tr>
+<tr>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q1/cls_correct_q1_1_1.gif" alt="img"></td>
+</tr>
+<tr>
+<td>lamp</td>
+<td>lamp</td>
+<td><img src="output/q1/cls_correct_q1_2_2.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h4 id="incorrected-predicted-pointclouds">Incorrected Predicted PointClouds</h4>
+<table>
+<thead>
+<tr>
+<th>pred-class</th>
+<th>gt-class</th>
+<th>point-cloud</th>
+<th>comment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lamp</td>
+<td>chair</td>
+<td><img src="output/q1/cls_incorrect_q1_2_0.gif" alt="img"></td>
+<td>the chair is folded which<br />confused the mode</td>
+</tr>
+<tr>
+<td>lamp</td>
+<td>vase</td>
+<td><img src="output/q1/cls_incorrect_q1_2_1.gif" alt="img"></td>
+<td>the vase looks similar to<br />the top of a lamp, thus<br />the inaccurate prediction</td>
+</tr>
+<tr>
+<td>vase</td>
+<td>lamp</td>
+<td><img src="output/q1/cls_incorrect_q1_1_2.gif" alt="img"></td>
+<td>the long legs makes it<br />confusing to predict it <br />as a lamp or a vase</td>
+</tr>
+</tbody>
+</table>
+<h2 id="segmentation-model">Segmentation Model</h2>
+<h4 id="accuracy-curve">Accuracy Curve</h4>
+<p><img src="output/q2/seg-plot-acc.png" alt="img"></p>
+<h4 id="loss-curve">Loss Curve</h4>
+<p><img src="output/q2/seg-plot-loss.png" alt="img"></p>
+<blockquote>
+<p>Test-accuracy from <strong>python eval_sef.py: 0.88</strong></p>
+</blockquote>
+<h5 id="good-predicted-segmentations">Good Predicted Segmentations</h5>
+<table>
+<thead>
+<tr>
+<th>acc</th>
+<th>gt-segments</th>
+<th>pred-segments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.991</td>
+<td><img src="output/q2/best_gt_48_acc0.9910.gif" alt="img"></td>
+<td><img src="output/q2/best_pred_48_acc0.9910.gif" alt="img"></td>
+</tr>
+<tr>
+<td>0.993</td>
+<td><img src="output/q2/best_gt_264_acc0.9930.gif" alt="img"></td>
+<td><img src="output/q2/best_pred_264_acc0.9930.gif" alt="img"></td>
+</tr>
+<tr>
+<td>0.991</td>
+<td><img src="output/q2/best_gt_401_acc0.9910.gif" alt="img"></td>
+<td><img src="output/q2/best_pred_401_acc0.9910.gif" alt="img"></td>
+</tr>
+<tr>
+<td>0.993</td>
+<td><img src="output/q2/best_gt_562_acc0.9930.gif" alt="img"></td>
+<td><img src="output/q2/best_pred_562_acc0.9930.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h5 id="bad-predicted-segmentations">Bad Predicted Segmentations</h5>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">acc</th>
+<th style="text-align:right">gt-segments</th>
+<th>pred-segments</th>
+<th>comment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">0.46</td>
+<td style="text-align:right"><img src="output/q2/worst_gt_235_acc0.4600.gif" alt="img"></td>
+<td><img src="output/q2/worst_pred_235_acc0.4600.gif" alt="img"></td>
+<td>this is an intricate chair<br />(complext),thus<br />confusing the model</td>
+</tr>
+<tr>
+<td style="text-align:left">0.466</td>
+<td style="text-align:right"><img src="output/q2/worst_gt_351_acc0.4660.gif" alt="img"></td>
+<td><img src="output/q2/worst_pred_351_acc0.4660.gif" alt="img"></td>
+<td>the model is unable to understand<br />difference between the side, <br />which look very similar, thus the<br />inaccurate prediction</td>
+</tr>
+<tr>
+<td style="text-align:left">0.537</td>
+<td style="text-align:right"><img src="output/q2/worst_gt_426_acc0.5370.gif" alt="img"></td>
+<td><img src="output/q2/worst_pred_426_acc0.5370.gif" alt="img"></td>
+<td>again, the sides look similar and<br />model is unable to find the <br />difference</td>
+</tr>
+<tr>
+<td style="text-align:left">0.544</td>
+<td style="text-align:right"><img src="output/q2/worst_gt_61_acc0.5440.gif" alt="img"></td>
+<td><img src="output/q2/worst_pred_61_acc0.5440.gif" alt="img"></td>
+<td>this is again a complex chair,<br />which is making the model difficult<br />to identify different segments</td>
+</tr>
+</tbody>
+</table>
+<p>The model performs well on standard objects with clear part boundaries ()&gt;95% accuracy) but struggles on complex geometries (&lt;60% accuracy), especially at ambiguous boundaries. This highlights PointNet&#39;s limitation in handling non-standard structures due to its lack of contextual understanding.</p>
+<hr>
+<h2 id="robustness-analysis">Robustness Analysis</h2>
+<h5 id="procedure">Procedure</h5>
+<p>I implemented a function to rotate the point cloud based on a user-specified axis and angle. The rotation is performed using an SE(2) rotation matrix RR, which is applied to the point cloud for both classification and segmentation tasks.</p>
+<h5 id="task1-input-point-cloud-rotation-classification">Task1: Input Point-cloud Rotation - Classification</h5>
+<h5 id="visualization-correct-classifications">Visualization - Correct Classifications</h5>
+<table>
+<thead>
+<tr>
+<th>axis</th>
+<th>deg</th>
+<th>pred-class</th>
+<th>gt-class</th>
+<th>point-cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>x</td>
+<td>45</td>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_0_0_axisx_deg45.gif" alt="img"></td>
+</tr>
+<tr>
+<td>x</td>
+<td>90</td>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_0_0_axisx_deg90.gif" alt="img"></td>
+</tr>
+<tr>
+<td>x</td>
+<td>180</td>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_0_0_axisx_deg180.gif" alt="img"></td>
+</tr>
+<tr>
+<td>z</td>
+<td>45</td>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_0_0_axisz_deg45.gif" alt="img"></td>
+</tr>
+<tr>
+<td>z</td>
+<td>90</td>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_0_0_axisz_deg90.gif" alt="img"></td>
+</tr>
+<tr>
+<td>z</td>
+<td>180</td>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_0_0_axisz_deg180.gif" alt="img"></td>
+</tr>
+<tr>
+<td>x</td>
+<td>45</td>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_1_1_axisx_deg45.gif" alt="img"></td>
+</tr>
+<tr>
+<td>x</td>
+<td>90</td>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_1_1_axisx_deg90.gif" alt="img"></td>
+</tr>
+<tr>
+<td>x</td>
+<td>180</td>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_1_1_axisx_deg180.gif" alt="img"></td>
+</tr>
+<tr>
+<td>z</td>
+<td>45</td>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_1_1_axisz_deg45.gif" alt="img"></td>
+</tr>
+<tr>
+<td>z</td>
+<td>90</td>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_1_1_axisz_deg90.gif" alt="img"></td>
+</tr>
+<tr>
+<td>z</td>
+<td>180</td>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q3/rots/cls/cls_correct_q3_1_1_axisz_deg180.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h5 id="visualization-incorrect-classifications">Visualization - Incorrect Classifications</h5>
+<table>
+<thead>
+<tr>
+<th>axis</th>
+<th>deg</th>
+<th>pred-class</th>
+<th>gt-class</th>
+<th>point-cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>x</td>
+<td>45</td>
+<td>vase</td>
+<td>lamp</td>
+<td><img src="output/q3/rots/cls/cls_incorrect_q3_1_2_axisx_deg45.gif" alt="img"></td>
+</tr>
+<tr>
+<td>x</td>
+<td>90</td>
+<td>vase</td>
+<td>lamp</td>
+<td><img src="output/q3/rots/cls/cls_incorrect_q3_1_2_axisx_deg90.gif" alt="img"></td>
+</tr>
+<tr>
+<td>x</td>
+<td>180</td>
+<td>vase</td>
+<td>lamp</td>
+<td><img src="output/q3/rots/cls/cls_incorrect_q3_1_2_axisx_deg180.gif" alt="img"></td>
+</tr>
+<tr>
+<td>z</td>
+<td>45</td>
+<td>vase</td>
+<td>chair</td>
+<td><img src="output/q3/rots/cls/cls_incorrect_q3_1_0_axisz_deg45.gif" alt="img"></td>
+</tr>
+<tr>
+<td>z</td>
+<td>90</td>
+<td>vase</td>
+<td>chair</td>
+<td><img src="output/q3/rots/cls/cls_incorrect_q3_1_0_axisz_deg90.gif" alt="img"></td>
+</tr>
+<tr>
+<td>z</td>
+<td>180</td>
+<td>vase</td>
+<td>lamp</td>
+<td><img src="output/q3/rots/cls/cls_incorrect_q3_1_2_axisz_deg180.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h5 id="accuracy-">Accuracy:</h5>
+<ul>
+<li>axis :x, deg :45 | test accuracy: 0.6222455403987408</li>
+<li>axis :x, deg :90 | test accuracy: 0.28226652675760755</li>
+<li>axis :x, deg :180 | test accuracy: 0.657922350472193</li>
+<li>axis :y, deg :45 | test accuracy: 0.7040923399790137</li>
+<li>axis :y, deg :90 | test accuracy: 0.5750262329485835</li>
+<li>axis :y, deg :180 | test accuracy: 0.3273871983210913</li>
+<li>axis :z, deg :45 | test accuracy: 0.5697796432318992</li>
+<li>axis :z, deg :90 | test accuracy: 0.25813221406086045</li>
+<li>axis :z, deg :180 | test accuracy: 0.5624344176285414</li>
+</ul>
+<h5 id="interpretation">Interpretation</h5>
+<p>As shown, the accuracy drops significantly—likely because the rotation distorts the shape and geometry of the point clouds, causing the model to misclassify them. I expect the accuracy to recover as the rotation approaches 360°, since geometries at 90° and 270° appear similar, which may help the model regain confidence.</p>
+<h4 id="task1-input-point-cloud-rotation-segmentation">Task1: Input Point-cloud Rotation - Segmentation</h4>
+<h5 id="visualization-correct-segmentations">Visualization - Correct Segmentations</h5>
+<table>
+<thead>
+<tr>
+<th>deg</th>
+<th>accuracy</th>
+<th>gt-segmentations</th>
+<th>pred-segmentations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>45</td>
+<td>0.854</td>
+<td><img src="output/q3/rots/seg/best_gt_585_acc0.8540_axisx_deg45.gif" alt="img"></td>
+<td><img src="output/q3/rots/seg/best_pred_585_acc0.8540_axisx_deg45.gif" alt="img"></td>
+</tr>
+<tr>
+<td>90</td>
+<td>0.634</td>
+<td><img src="output/q3/rots/seg/best_gt_445_acc0.6340_axisx_deg90.gif" alt="img"></td>
+<td><img src="output/q3/rots/seg/best_pred_445_acc0.6340_axisx_deg90.gif" alt="img"></td>
+</tr>
+<tr>
+<td>180</td>
+<td>0.616</td>
+<td><img src="output/q3/rots/seg/best_gt_224_acc0.6160_axisx_deg180.gif" alt="img"></td>
+<td><img src="output/q3/rots/seg/best_pred_224_acc0.6160_axisx_deg180.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h5 id="visualization-incorrect-segmentations">Visualization - Incorrect Segmentations</h5>
+<table>
+<thead>
+<tr>
+<th>deg</th>
+<th>accuracy</th>
+<th>gt-segments</th>
+<th>pred-segments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>45</td>
+<td>0.192</td>
+<td><img src="output/q3/rots/seg/worst_gt_562_acc0.1920_axisx_deg45.gif" alt="img"></td>
+<td><img src="output/q3/rots/seg/worst_pred_562_acc0.1920_axisx_deg45.gif" alt="img"></td>
+</tr>
+<tr>
+<td>90</td>
+<td>0.035</td>
+<td><img src="output/q3/rots/seg/worst_gt_60_acc0.0350_axisx_deg90.gif" alt="img"></td>
+<td><img src="output/q3/rots/seg/worst_pred_60_acc0.0350_axisx_deg90.gif" alt="img"></td>
+</tr>
+<tr>
+<td>180</td>
+<td>0.015</td>
+<td><img src="output/q3/rots/seg/worst_gt_445_acc0.0150_axisx_deg180.gif" alt="img"></td>
+<td><img src="output/q3/rots/seg/worst_pred_445_acc0.0150_axisx_deg180.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h5 id="accuracy">Accuracy</h5>
+<p>axis :z, deg :180 | test accuracy: 0.5697796432318992
+axis :z, deg :90 | test accuracy: 0.2633788037775446
+axis :z, deg :45 | test accuracy: 0.5634837355718783</p>
+<p>axis :x, deg :45 | test accuracy: 0.6274921301154249
+axis :x, deg :90 | test accuracy: 0.2801678908709339
+axis :x, deg :180 | test accuracy: 0.6589716684155299</p>
+<p>axis :y, deg :180 | test accuracy: 0.32214060860440713
+axis :y, deg :90 | test accuracy: 0.577124868835257
+axis :y, deg :45 | test accuracy: 0.689401888772298</p>
+<h5 id="interpretation">Interpretation</h5>
+<p>As shown, the accuracy drops significantly—likely because rotation distorts the shape and geometry of the point clouds, causing the model to misclassify chair segments that begin to resemble others. However, I expect the accuracy to recover as the rotation approaches 360°, since geometries at 90° and 270° appear similar, which may help the model regain confidence.</p>
+<h4 id="task2-number-of-points-in-point-cloud-classification">Task2: Number of points in Point-cloud - Classification</h4>
+<h5 id="procedure">Procedure</h5>
+<p>For this experiment, I changed the <code>num_points</code> argument and tested the accuracy of both segmentation and classification models.</p>
+<p>The model was trained and evaluated on point clouds with 1000 points due to limited GPU RAM, which restricted testing on point clouds with more than 1000 points.Visualization - Correct Classification</p>
+<table>
+<thead>
+<tr>
+<th>num_pts</th>
+<th>pred-class</th>
+<th>gt-class</th>
+<th>point-cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>500</td>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q3/pts/cls/cls_correct_q3_0_0_pts500.gif" alt="img"></td>
+</tr>
+<tr>
+<td>500</td>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q3/pts/cls/cls_correct_q3_1_1_pts500.gif" alt="img"></td>
+</tr>
+<tr>
+<td>500</td>
+<td>lamp</td>
+<td>lamp</td>
+<td><img src="output/q3/pts/cls/cls_correct_q3_2_2_pts500.gif" alt="img"></td>
+</tr>
+<tr>
+<td>100</td>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q3/pts/cls/cls_correct_q3_0_0_pts100.gif" alt="img"></td>
+</tr>
+<tr>
+<td>100</td>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q3/pts/cls/cls_correct_q3_1_1_pts100.gif" alt="img"></td>
+</tr>
+<tr>
+<td>100</td>
+<td>lamp</td>
+<td>lamp</td>
+<td><img src="output/q3/pts/cls/cls_correct_q3_2_2_pts100.gif" alt="img"></td>
+</tr>
+<tr>
+<td>50</td>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q3/pts/cls/cls_correct_q3_0_0_pts50.gif" alt="img"></td>
+</tr>
+<tr>
+<td>50</td>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q3/pts/cls/cls_correct_q3_1_1_pts50.gif" alt="img"></td>
+</tr>
+<tr>
+<td>50</td>
+<td>lamp</td>
+<td>lamp</td>
+<td><img src="output/q3/pts/cls/cls_correct_q3_2_2_pts50.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h5 id="visualization-incorrect-classification">Visualization - Incorrect Classification</h5>
+<table>
+<thead>
+<tr>
+<th>num_ptr</th>
+<th>pred-class</th>
+<th>gt-class</th>
+<th>point-cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>500</td>
+<td>lamp</td>
+<td>chair</td>
+<td><img src="output/q3/pts/cls/cls_incorrect_q3_2_0_pts500.gif" alt="img"></td>
+</tr>
+<tr>
+<td>500</td>
+<td>lamp</td>
+<td>vase</td>
+<td><img src="output/q3/pts/cls/cls_incorrect_q3_2_1_pts500.gif" alt="img"></td>
+</tr>
+<tr>
+<td>500</td>
+<td>vase</td>
+<td>lamp</td>
+<td><img src="output/q3/pts/cls/cls_incorrect_q3_1_2_pts500.gif" alt="img"></td>
+</tr>
+<tr>
+<td>100</td>
+<td>vase</td>
+<td>chair</td>
+<td><img src="output/q3/pts/cls/cls_incorrect_q3_1_0_pts100.gif" alt="img"></td>
+</tr>
+<tr>
+<td>100</td>
+<td>lamp</td>
+<td>vase</td>
+<td><img src="output/q3/pts/cls/cls_incorrect_q3_2_1_pts100.gif" alt="img"></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>100</td>
+<td>vase</td>
+<td>lamp</td>
+<td><img src="output/q3/pts/cls/cls_incorrect_q3_1_2_pts100.gif" alt="img"></td>
+</tr>
+<tr>
+<td>50</td>
+<td>lamp</td>
+<td>chair</td>
+<td><img src="output/q3/pts/cls/cls_incorrect_q3_2_0_pts50.gif" alt="img"></td>
+</tr>
+<tr>
+<td>50</td>
+<td>chair</td>
+<td>vase</td>
+<td><img src="output/q3/pts/cls/cls_incorrect_q3_0_1_pts50.gif" alt="img"></td>
+</tr>
+<tr>
+<td>50</td>
+<td>vase</td>
+<td>lamp</td>
+<td><img src="output/q3/pts/cls/cls_incorrect_q3_1_2_pts50.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h5 id="accuracy">Accuracy</h5>
+<ol>
+<li>num_points :500 | test accuracy: 0.9674</li>
+<li>num_points :100 | test accuracy: 0.9097</li>
+<li>num_points :50   | test accuracy: 0.7261</li>
+</ol>
+<h5 id="interpretation">Interpretation</h5>
+<p>As observed, the classification model remains highly robust even with fewer points. This is likely because it has learned to recognize the key geometric features that define each object, and even with reduced points, the overall shape remains sufficiently intact for accurate classification.</p>
+<h4 id="task2-number-of-points-in-point-cloud-segmentations">Task2: Number of points in Point-cloud- Segmentations</h4>
+<h5 id="visualization-best-segmentation">Visualization - Best Segmentation</h5>
+<table>
+<thead>
+<tr>
+<th>num_pts</th>
+<th>accuracy</th>
+<th>gt-poincloud</th>
+<th>pred-pointcloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>500</td>
+<td>0.992</td>
+<td><img src="output/q3/pts/seg/seg2/best_gt_44_acc0.9920_pts500.gif" alt="img"></td>
+<td><img src="output/q3/pts/seg/seg2/best_pred_44_acc0.9920_pts500.gif" alt="img"></td>
+</tr>
+<tr>
+<td>100</td>
+<td>0.980</td>
+<td><img src="output/q3/pts/seg/seg2/best_gt_21_acc0.9800_pts100.gif" alt="img"></td>
+<td><img src="output/q3/pts/seg/seg2/best_pred_21_acc0.9800_pts100.gif" alt="img"></td>
+</tr>
+<tr>
+<td>50</td>
+<td>0.980</td>
+<td><img src="output/q3/pts/seg/seg2/best_gt_115_acc0.9800_pts50.gif" alt="img"></td>
+<td><img src="output/q3/pts/seg/seg2/best_pred_115_acc0.9800_pts50.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h5 id="visualization-worst-segmentation">Visualization - Worst Segmentation</h5>
+<table>
+<thead>
+<tr>
+<th>num_ptr</th>
+<th>accuracy</th>
+<th>gt-pointcloud</th>
+<th>pred-pointcloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>500</td>
+<td>0.468</td>
+<td><img src="output/q3/pts/seg/seg2/worst_gt_26_acc0.4680_pts500.gif" alt="img"></td>
+<td><img src="output/q3/pts/seg/seg2/worst_pred_26_acc0.4680_pts500.gif" alt="img"></td>
+</tr>
+<tr>
+<td>100</td>
+<td>0.260</td>
+<td><img src="output/q3/pts/seg/seg2/worst_gt_42_acc0.2600_pts100.gif" alt="img"></td>
+<td><img src="output/q3/pts/seg/seg2/worst_pred_42_acc0.2600_pts100.gif" alt="img"></td>
+</tr>
+<tr>
+<td>50</td>
+<td>0.260</td>
+<td><img src="output/q3/pts/seg/seg2/worst_gt_256_acc0.2600_pts50.gif" alt="img"></td>
+<td><img src="output/q3/pts/seg/seg2/worst_pred_256_acc0.2600_pts50.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h5 id="accuracy">Accuracy</h5>
+<ol>
+<li>num_points :500 | test accuracy: 0.8728298217179903</li>
+<li>num_points :100 | test accuracy: 0.7854619124797407</li>
+<li>num_points :50 | test accuracy: 0.7372771474878445</li>
+</ol>
+<h5 id="interpretation">Interpretation</h5>
+<p>As observed, the segmentation model remains fairly robust with fewer points, likely because it has learned to identify key geometric features that define the object. However, as the number of points decreases, some parts of the chair start to resemble others, leading to occasional incorrect segmentations.</p>
+<hr>
+<h2 id="bonus-question-locality">Bonus Question - Locality</h2>
+<h4 id="model-classification">Model - Classification</h4>
+<p><strong>DGCNN</strong>-I implemented the DGCNN architecture with a reduced number of layers to speed up training and fit it on the GPU. I was only able to train the classification network. The <code>knn</code> and <code>get_graph_features</code> methods were adapted directly from the reference implementation provided in the DGCNN paper.</p>
+<p>Due to limited GPU RAM and a denser model, I had to use a smaller batch size, resulting in longer epoch times. As a result, I was only able to train for 25 epochs, but the model still achieved excellent performance with an accuracy of 0.9617.</p>
+<h4 id="plots">Plots</h4>
+<h5 id="training-accuracy">Training Accuracy</h5>
+<p><img src="output/q4/cls/dgcnn-train-acc.png" alt="img"></p>
+<h5 id="training-loss">Training Loss</h5>
+<p><img src="output/q4/cls/dgcnn-train-losee.png" alt="img"></p>
+<blockquote>
+<p>Test-accuracy from <strong>python eval_cls.py: 0.95</strong></p>
+</blockquote>
+<h4 id="analysis">Analysis</h4>
+<p>The results are more robust to orientation changes, likely due to the added locality. However, with fewer training iterations, the model doesn&#39;t reach the accuracy achieved by the previous architecture (Q1).</p>
+<h4 id="visualizations-correct">Visualizations - Correct</h4>
+<table>
+<thead>
+<tr>
+<th>pred-class</th>
+<th>gt-class</th>
+<th>point-cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chair</td>
+<td>chair</td>
+<td><img src="output/q4/cls/cls_correct_q1_0_0.gif" alt="img"></td>
+</tr>
+<tr>
+<td>vase</td>
+<td>vase</td>
+<td><img src="output/q4/cls/cls_correct_q1_1_1.gif" alt="img"></td>
+</tr>
+<tr>
+<td>lamp</td>
+<td>lamp</td>
+<td><img src="output/q4/cls/cls_correct_q1_2_2.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+<h4 id="visualizations-incorrect">Visualizations - Incorrect</h4>
+<table>
+<thead>
+<tr>
+<th>pred-class</th>
+<th>gt-class</th>
+<th>point-cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>lamp</td>
+<td>chair</td>
+<td><img src="output/q4/cls/cls_incorrect_q1_2_0.gif" alt="img"></td>
+</tr>
+<tr>
+<td>chair</td>
+<td>vaise</td>
+<td><img src="output/q4/cls/cls_incorrect_q1_0_1.gif" alt="img"></td>
+</tr>
+<tr>
+<td>vase</td>
+<td>lamp</td>
+<td><img src="output/q4/cls/cls_incorrect_q1_0_2.gif" alt="img"></td>
+</tr>
+</tbody>
+</table>
+

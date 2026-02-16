@@ -1,0 +1,14 @@
+### Rotation
+
+axis :z, deg :180 | test accuracy: 0.5697796432318992
+axis :z, deg :90 | test accuracy: 0.2633788037775446
+axis :z, deg :45 | test accuracy: 0.5634837355718783
+
+axis :x, deg :45 | test accuracy: 0.6274921301154249
+axis :x, deg :90 | test accuracy: 0.2801678908709339
+axis :x, deg :180 | test accuracy: 0.6589716684155299
+
+axis :y, deg :180 | test accuracy: 0.32214060860440713
+axis :y, deg :90 | test accuracy: 0.577124868835257
+axis :y, deg :45 | test accuracy: 0.689401888772298
+

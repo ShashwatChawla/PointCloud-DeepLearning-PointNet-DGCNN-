@@ -1,0 +1,9 @@
+### Num_pts: 
+
+1. num_points :500 | test accuracy: 0.8728298217179903
+2. num_points :100 | test accuracy: 0.7854619124797407
+3. num_points :50 | test accuracy: 0.7372771474878445
+
+
+
+
